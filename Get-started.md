@@ -31,8 +31,12 @@ How:
 - generate python3 virtual environement for the project: python3 -m venv ./venv
 3) Install requirement 
 - Active virtualenvironement: source venv/bin/activate
-- Install requirement: pip install -r requirement.txt
-
+- Install requirement: pip install -r requirements.txt
+4)run the server
+- Migrate the Database: python3 manage.py migrate
+- Run the local development server: python manage.py runserver to see if it runs
+- This user can be used to log into the Backend server: python manage.py createsuperuser
+- Log in to the Backend at http://127.0.0.1:8000/admin 
 
 
 
